@@ -3,7 +3,7 @@
 ### Summary
 CTO at [@Polvor-Tecnologia-e-Software](https://github.com/Polvor-Tecnologia-e-Software)<br>
 Building [@Gestor-de-Agencias](https://github.com/Gestor-de-Agencias)<br>
-Bachelor's in Systems Analysis and Development — UNISINOS<br>
+Degree in Systems Analysis and Development — UNISINOS<br>
 Postgraduate student in Information Security and Software Engineering — UNIASSELVI
 
 ### Links
